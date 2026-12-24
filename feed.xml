@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Visa Rules Watch</title>
+    <link>https://lim792.github.io/visa-rules-watch/</link>
+    <description>Daily, source-linked visa rule changes for ordinary travellers</description>
+    <language>en-gb</language>
+    <atom:link href="https://lim792.github.io/visa-rules-watch/feed.xml" rel="self" type="application/rss+xml"/>
+  </channel>
+</rss>

@@ -1,0 +1,7 @@
+[
+  { "iso2": "XR", "name": "Example Republic", "official_entry_url": "https://example.com/example-republic/entry" },
+  { "iso2": "XL", "name": "Exampleland", "official_entry_url": "https://example.com/exampleland/entry" },
+  { "iso2": "XS", "name": "Sample Isles", "official_entry_url": "https://example.com/sample-isles/entry" },
+  { "iso2": "XD", "name": "Demo Federation", "official_entry_url": "https://example.com/demo-federation/entry" },
+  { "iso2": "XP", "name": "Port Example", "official_entry_url": "https://example.com/port-example/entry" }
+]
