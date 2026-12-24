@@ -1,0 +1,74 @@
+[
+  {
+    "passport": "XR",
+    "destination": "XS",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Example only. An approved electronic travel authorisation is required before boarding.",
+    "official_source_url": "https://example.com/sample-isles/eta-notice",
+    "last_checked": "2026-12-23"
+  },
+  {
+    "passport": "XR",
+    "destination": "XD",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Example only. Tourism and short business visits.",
+    "official_source_url": "https://example.com/demo-federation/stay-notice",
+    "last_checked": "2026-12-23"
+  },
+  {
+    "passport": "XR",
+    "destination": "XP",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Example only. Visa-free access is listed as taking effect on 1 February 2027.",
+    "official_source_url": "https://example.com/port-example/visa-free-notice",
+    "last_checked": "2026-12-22"
+  },
+  {
+    "passport": "XL",
+    "destination": "XS",
+    "requirement": "e-visa",
+    "max_stay": "30 days",
+    "notes": "Example only. Apply on the official Sample Isles portal before travel.",
+    "official_source_url": "https://example.com/sample-isles/entry",
+    "last_checked": "2026-12-23"
+  },
+  {
+    "passport": "XL",
+    "destination": "XD",
+    "requirement": "visa on arrival",
+    "max_stay": "14 days",
+    "notes": "Example only. Issued at designated ports. Proof of onward travel is required.",
+    "official_source_url": "https://example.com/demo-federation/entry-notice",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "passport": "XL",
+    "destination": "XP",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Example only. Visa-free entry is listed as suspended.",
+    "official_source_url": "https://example.com/port-example/suspension-notice",
+    "last_checked": "2026-12-18"
+  },
+  {
+    "passport": "XR",
+    "destination": "XL",
+    "requirement": "visa-free",
+    "max_stay": "60 days",
+    "notes": "Example only. Passport must be valid for six months beyond arrival.",
+    "official_source_url": "https://example.com/exampleland/entry",
+    "last_checked": "2026-12-23"
+  },
+  {
+    "passport": "XL",
+    "destination": "XR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Example only. Apply at an Example Republic mission before travel.",
+    "official_source_url": "https://example.com/example-republic/entry",
+    "last_checked": "2026-12-21"
+  }
+]
