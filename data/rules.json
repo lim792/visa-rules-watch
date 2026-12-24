@@ -1,1 +1,3017 @@
-[]
+[
+  {
+    "passport": "AU",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CH",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "30-day visa exemption for tourism since 15 September 2026.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under the bilateral visa exemption agreement.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under the bilateral visa exemption agreement.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Under the bilateral visa exemption agreement.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "TH",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Under the bilateral visa exemption agreement.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CH",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AR",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Short-term stay under a reciprocal visa exemption arrangement.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Visa exemption applies only to holders of an ICAO-compliant ePassport.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Visa exemption applies only to holders of an ICAO-compliant ePassport.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Visa exemption applies only to holders of an ICAO-compliant ePassport.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "15 days",
+    "notes": "Visa exemption applies only to holders of an ICAO-compliant ePassport.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "JP",
+    "requirement": "visa-free",
+    "max_stay": "15 days",
+    "notes": "Only for travellers who registered an ICAO-compliant ePassport with a Japanese diplomatic mission in Indonesia.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "JP",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the Ministry of Foreign Affairs list of visa exemption arrangements for short-term stays.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "JP",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the Ministry of Foreign Affairs list of visa exemption arrangements for short-term stays.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "JP",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the Ministry of Foreign Affairs list of visa exemption arrangements for short-term stays.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "JP",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the Ministry of Foreign Affairs list of visa exemption arrangements for short-term stays.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "JP",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the Ministry of Foreign Affairs list of visa exemption arrangements for short-term stays.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "JP",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the Ministry of Foreign Affairs list of visa exemption arrangements for short-term stays.",
+    "official_source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CH",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IE",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ES",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IT",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NL",
+    "destination": "US",
+    "requirement": "eTA",
+    "max_stay": "90 days",
+    "notes": "Visa Waiver Program: an approved ESTA is required before travel.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MX",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AR",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "EG",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TR",
+    "destination": "US",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not a Visa Waiver Program country; a visitor visa (B-1/B-2) is needed.",
+    "official_source_url": "https://www.dhs.gov/visa-waiver-program",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "CA",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "US citizens do not need a visa or an eTA.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CH",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IE",
+    "destination": "CA",
+    "requirement": "eTA",
+    "max_stay": null,
+    "notes": "An eTA is needed when flying to or transiting through Canada; not needed when arriving by land or sea.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa-required country.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa-required country.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa-required country.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa-required country.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa-required country.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Visa required, but some citizens may qualify for an eTA instead when flying, if they held a Canadian visitor visa in the past 10 years or hold a valid US nonimmigrant visa.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Visa required, but some citizens may qualify for an eTA instead when flying, if they held a Canadian visitor visa in the past 10 years or hold a valid US nonimmigrant visa.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MX",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Visa required, but some citizens may qualify for an eTA instead when flying, if they held a Canadian visitor visa in the past 10 years or hold a valid US nonimmigrant visa.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Visa required, but some citizens may qualify for an eTA instead when flying, if they held a Canadian visitor visa in the past 10 years or hold a valid US nonimmigrant visa.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Visa required, but some citizens may qualify for an eTA instead when flying, if they held a Canadian visitor visa in the past 10 years or hold a valid US nonimmigrant visa.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "CA",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Visa required, but some citizens may qualify for an eTA instead when flying, if they held a Canadian visitor visa in the past 10 years or hold a valid US nonimmigrant visa.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CH",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MX",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AR",
+    "destination": "GB",
+    "requirement": "eTA",
+    "max_stay": "6 months",
+    "notes": "An Electronic Travel Authorisation is needed to visit for up to 6 months.",
+    "official_source_url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TR",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "EG",
+    "destination": "GB",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a visa national in the Immigration Rules.",
+    "official_source_url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MX",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AR",
+    "destination": "FR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "EG",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TR",
+    "destination": "FR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MX",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AR",
+    "destination": "DE",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Exempt under Annex II of EU Regulation 2018/1806. ETIAS is not yet in operation.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "EG",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TR",
+    "destination": "DE",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed in Annex I of EU Regulation 2018/1806 as needing a visa.",
+    "official_source_url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "SG",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed by ICA as needing an entry visa. An SG Arrival Card is also required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "SG",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed by ICA as needing an entry visa. An SG Arrival Card is also required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "SG",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Not on ICA's list of countries and places that require a visa. An SG Arrival Card is still required.",
+    "official_source_url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Visa exemption for Indian nationals runs until 31 December 2026; from 1 January 2027 a visa is required before arrival.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "MY",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Listed as a country required to apply for a visa; entry by air only.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Listed among countries that do not require a visa for any purpose of entry.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Listed among countries that do not require a visa for any purpose of entry.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Listed among countries that do not require a visa for any purpose of entry.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Listed among countries that do not require a visa for any purpose of entry.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Listed among countries that do not require a visa for any purpose of entry.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Listed among countries that do not require a visa for any purpose of entry.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CH",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Listed among countries that do not require a visa for any purpose of entry.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IE",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": null,
+    "notes": "Listed among countries that do not require a visa for any purpose of entry.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": "Less than 1 month",
+    "notes": "ASEAN nationals do not need a visa for stays of less than one month.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": "Less than 1 month",
+    "notes": "ASEAN nationals do not need a visa for stays of less than one month.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": "Less than 1 month",
+    "notes": "ASEAN nationals do not need a visa for stays of less than one month.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "MY",
+    "requirement": "visa-free",
+    "max_stay": "Less than 1 month",
+    "notes": "ASEAN nationals do not need a visa for stays of less than one month.",
+    "official_source_url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "6 months",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "3 months",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "3 months",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MX",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "3 months",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AR",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TR",
+    "destination": "KR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": "Listed by K-ETA as able to enter without a visa. The temporary K-ETA exemption for eligible countries runs until 31 December 2027.",
+    "official_source_url": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AR",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CH",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IE",
+    "destination": "CN",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Unilateral visa-free policy for ordinary passports, extended until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "VN",
+    "requirement": "visa-free",
+    "max_stay": "45 days",
+    "notes": "Under Government Resolution 44/NQ-CP, in force until 14 March 2028.",
+    "official_source_url": "https://english.luatvietnam.vn/ngoai-giao/resolution-44-nq-cp-2025-on-visa-exemption-for-citizens-of-12-countries-393141-d1.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "VN",
+    "requirement": "visa-free",
+    "max_stay": "45 days",
+    "notes": "Under Government Resolution 44/NQ-CP, in force until 14 March 2028.",
+    "official_source_url": "https://english.luatvietnam.vn/ngoai-giao/resolution-44-nq-cp-2025-on-visa-exemption-for-citizens-of-12-countries-393141-d1.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "VN",
+    "requirement": "visa-free",
+    "max_stay": "45 days",
+    "notes": "Under Government Resolution 44/NQ-CP, in force until 14 March 2028.",
+    "official_source_url": "https://english.luatvietnam.vn/ngoai-giao/resolution-44-nq-cp-2025-on-visa-exemption-for-citizens-of-12-countries-393141-d1.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "VN",
+    "requirement": "visa-free",
+    "max_stay": "45 days",
+    "notes": "Under Government Resolution 44/NQ-CP, in force until 14 March 2028.",
+    "official_source_url": "https://english.luatvietnam.vn/ngoai-giao/resolution-44-nq-cp-2025-on-visa-exemption-for-citizens-of-12-countries-393141-d1.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "VN",
+    "requirement": "visa-free",
+    "max_stay": "45 days",
+    "notes": "Under Government Resolution 44/NQ-CP, in force until 14 March 2028.",
+    "official_source_url": "https://english.luatvietnam.vn/ngoai-giao/resolution-44-nq-cp-2025-on-visa-exemption-for-citizens-of-12-countries-393141-d1.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "VN",
+    "requirement": "e-visa",
+    "max_stay": "90 days",
+    "notes": "E-visas are available to citizens of all countries and territories, single or multiple entry, up to 90 days.",
+    "official_source_url": "https://xaydungchinhsach.chinhphu.vn/tu-15-8-cap-thi-thuc-dien-tu-cho-cong-dan-tat-ca-cac-nuoc-vung-lanh-tho-119230814172713431.htm",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Tourism purposes.",
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Tourism and transit.",
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": "Since 2 January 2026.",
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days in any 180-day period",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AR",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "90 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "30 days per entry, up to 90 days in any 180-day period",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "TR",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": null,
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "TR",
+    "requirement": "e-visa",
+    "max_stay": "30 days",
+    "notes": "Ordinary passport holders can get a single-entry e-Visa online.",
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "TR",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Ordinary passport holders may obtain an e-Visa online.",
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "TR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Ordinary passport holders need a visa. Those holding a valid Schengen, US, UK or Irish visa or residence permit may get a single-entry e-Visa valid for one month.",
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "TR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Ordinary passport holders need a visa. Those holding a valid Schengen, US, UK or Irish visa or residence permit may get a 30-day single-entry e-Visa.",
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "TR",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Ordinary passport holders need a visa from a Turkish mission.",
+    "official_source_url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "IN",
+    "requirement": "e-visa",
+    "max_stay": null,
+    "notes": "Listed as eligible for India's e-Visa.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "IN",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the e-Visa eligible list; apply for a visa through an Indian mission.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "IN",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the e-Visa eligible list; apply for a visa through an Indian mission.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "IN",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the e-Visa eligible list; apply for a visa through an Indian mission.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "EG",
+    "destination": "IN",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not on the e-Visa eligible list; apply for a visa through an Indian mission.",
+    "official_source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "eVisitor (subclass 651). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "eVisitor (subclass 651). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "eVisitor (subclass 651). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IE",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "eVisitor (subclass 651). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CH",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "eVisitor (subclass 651). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "Electronic Travel Authority (subclass 601). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "Electronic Travel Authority (subclass 601). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "Electronic Travel Authority (subclass 601). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "Electronic Travel Authority (subclass 601). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "Electronic Travel Authority (subclass 601). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "AU",
+    "requirement": "eTA",
+    "max_stay": "3 months",
+    "notes": "Electronic Travel Authority (subclass 601). From 28 November 2026 it carries the No Further Stay condition 8503.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NG",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "PH",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "AU",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Not eligible for an ETA or eVisitor; a Visitor visa (subclass 600) is needed.",
+    "official_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "US",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "GB",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AU",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CA",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "NZ",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "DE",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "FR",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "JP",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "KR",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SG",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "MY",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "TH",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ID",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "VN",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "AE",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "ZA",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "SA",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CH",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "30 days",
+    "notes": "Under Executive Order 408, as amended. Passport valid at least six months beyond the stay and a return or onward ticket are needed.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "BR",
+    "destination": "PH",
+    "requirement": "visa-free",
+    "max_stay": "59 days",
+    "notes": "Under an existing agreement.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "IN",
+    "destination": "PH",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Visa required, except that Indian nationals holding a valid Japanese, Australian, Canadian, Schengen, Singapore, UK or US visa or permanent residence may enter visa-free for up to 14 days.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  },
+  {
+    "passport": "CN",
+    "destination": "PH",
+    "requirement": "visa required",
+    "max_stay": null,
+    "notes": "Visa required, except for limited visa-free arrangements such as tourism with a valid Australian, Japanese, Canadian, Schengen or US visa.",
+    "official_source_url": "https://philembassy-bangkok.net/visa/",
+    "last_checked": "2026-12-24"
+  }
+]

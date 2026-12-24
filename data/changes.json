@@ -1,1 +1,281 @@
-[]
+[
+  {
+    "id": "cn-hainan-visa-free-20-countries-2026-12-17",
+    "date_announced": "2026-12-17",
+    "date_effective": "2026-12-18",
+    "countries_affected": [
+      {
+        "iso2": "CN",
+        "name": "China"
+      }
+    ],
+    "passports_affected": [
+      "MD",
+      "LA",
+      "TL",
+      "NP",
+      "JO",
+      "PG",
+      "CK",
+      "FM",
+      "VU",
+      "NU",
+      "NR",
+      "KI",
+      "TT",
+      "NI",
+      "BO",
+      "GY",
+      "JM",
+      "TN",
+      "TZ",
+      "ZM"
+    ],
+    "change_type": "visa-free-added",
+    "summary": "China added 20 countries to the visa-free scheme for Hainan province, bringing that regional scheme to 81 countries.",
+    "before": "Nationals of these 20 countries were not covered by the Hainan visa-free scheme.",
+    "after": "Ordinary passport holders from the 20 countries can enter through ports in Hainan and stay visa-free within the province for up to 30 days, for purposes such as tourism, business, family visits and medical treatment.",
+    "official_source_url": "https://www.nia.gov.cn/n741440/n741542/c1832135/content.html",
+    "extra_source_urls": [
+      "http://english.scio.gov.cn/pressroom/2026-12/18/content_118818953.html"
+    ],
+    "verified_on": "2026-12-24"
+  },
+  {
+    "id": "gb-eritrea-visit-visa-penalty-2026-12-10",
+    "date_announced": "2026-12-10",
+    "date_effective": "2026-12-10",
+    "countries_affected": [
+      {
+        "iso2": "GB",
+        "name": "United Kingdom"
+      }
+    ],
+    "passports_affected": [
+      "ER"
+    ],
+    "change_type": "suspension",
+    "summary": "The United Kingdom suspended the grant of visit visas to Eritrean nationals as a visa penalty over cooperation on returns.",
+    "before": "Eritrean nationals could apply for a UK visit visa.",
+    "after": "The power to grant entry clearance to Eritrean nationals on the visit route is suspended from 15:00 GMT on 10 December 2026, with limited exceptions. The penalty stays until cooperation on returns improves.",
+    "official_source_url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
+    "extra_source_urls": [],
+    "verified_on": "2026-12-24"
+  },
+  {
+    "id": "cn-visa-free-49-countries-extended-2028-2026-12-01",
+    "date_announced": "2026-12-01",
+    "date_effective": null,
+    "countries_affected": [
+      {
+        "iso2": "CN",
+        "name": "China"
+      }
+    ],
+    "passports_affected": [
+      "FR",
+      "DE",
+      "ES",
+      "IT",
+      "NL",
+      "CH",
+      "IE",
+      "HU",
+      "AT",
+      "BE",
+      "LU",
+      "AU",
+      "NZ",
+      "PL",
+      "PT",
+      "GR",
+      "CY",
+      "SI",
+      "SK",
+      "NO",
+      "FI",
+      "DK",
+      "IS",
+      "MC",
+      "LI",
+      "AD",
+      "KR",
+      "BG",
+      "RO",
+      "HR",
+      "ME",
+      "MK",
+      "MT",
+      "EE",
+      "LV",
+      "JP",
+      "BR",
+      "AR",
+      "CL",
+      "PE",
+      "UY",
+      "SA",
+      "OM",
+      "KW",
+      "BH",
+      "RU",
+      "SE",
+      "CA",
+      "GB"
+    ],
+    "change_type": "other",
+    "summary": "China extended its unilateral 30-day visa-free policy for ordinary passport holders from 49 countries until 31 December 2028.",
+    "before": "The unilateral visa-free policy for these countries was due to expire at the end of 2026.",
+    "after": "Ordinary passport holders from the 49 countries can enter China without a visa for up to 30 days for business, tourism, family or friends visits, exchanges or transit, until 31 December 2028.",
+    "official_source_url": "https://www.visaforchina.cn/YVR4_EN/tongzhigonggao/589919583390011392.html",
+    "extra_source_urls": [
+      "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261202/ea42cfd3e7bc4667be728da0c77bf147.html"
+    ],
+    "verified_on": "2026-12-24"
+  },
+  {
+    "id": "ca-ebola-measures-extended-2026-11-27",
+    "date_announced": "2026-11-27",
+    "date_effective": "2026-11-27",
+    "countries_affected": [
+      {
+        "iso2": "CA",
+        "name": "Canada"
+      }
+    ],
+    "passports_affected": "all",
+    "change_type": "suspension",
+    "summary": "Canada extended its temporary Ebola-related immigration measures until 25 February 2027 for people who listed the Democratic Republic of the Congo, South Sudan or Uganda as their country of residence.",
+    "before": "The temporary measures were due to end on 27 November 2026.",
+    "after": "Immigration documents, including previously approved visas, permits and eTAs, remain suspended until 23:59:59 ET on 25 February 2027 for people outside Canada who listed one of those three countries as their residence.",
+    "official_source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/government-canada-extends-temporary-border-measures-response-ebola-disease-outbreak.html",
+    "extra_source_urls": [
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/special-measures/ebola-2026.html"
+    ],
+    "verified_on": "2026-12-24"
+  },
+  {
+    "id": "my-india-visa-exemption-ends-2026-11-25",
+    "date_announced": "2026-11-25",
+    "date_effective": "2027-01-01",
+    "countries_affected": [
+      {
+        "iso2": "MY",
+        "name": "Malaysia"
+      }
+    ],
+    "passports_affected": [
+      "IN"
+    ],
+    "change_type": "visa-free-removed",
+    "summary": "Malaysia will end visa-free entry for Indian nationals from 1 January 2027, so they will need a visa before arrival.",
+    "before": "Indian nationals could enter Malaysia visa-free for up to 30 days until 31 December 2026.",
+    "after": "From 1 January 2027, Indian nationals must obtain a valid visa before arrival. Applications can be made through the MyVISA portal from 1 December 2026.",
+    "official_source_url": "https://www.kln.gov.my/web/ind_new-delhi/post/-9",
+    "extra_source_urls": [
+      "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/"
+    ],
+    "verified_on": "2026-12-24"
+  },
+  {
+    "id": "kr-k-eta-exemption-extended-2027-2026-11-23",
+    "date_announced": "2026-11-23",
+    "date_effective": "2027-01-01",
+    "countries_affected": [
+      {
+        "iso2": "KR",
+        "name": "South Korea"
+      }
+    ],
+    "passports_affected": "all",
+    "change_type": "other",
+    "summary": "South Korea extended its temporary K-ETA exemption by one year, until 31 December 2027, for the countries and regions already exempt.",
+    "before": "The temporary K-ETA exemption was due to end on 31 December 2026.",
+    "after": "Travellers from countries and regions currently exempt from K-ETA can continue to enter without a K-ETA until 31 December 2027. They may still apply for a K-ETA voluntarily for a fee.",
+    "official_source_url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822",
+    "extra_source_urls": [
+      "https://www.k-eta.go.kr/portal/apply/index.do"
+    ],
+    "verified_on": "2026-12-24"
+  },
+  {
+    "id": "au-no-further-stay-visitor-visas-2026-11-13",
+    "date_announced": "2026-11-13",
+    "date_effective": "2026-11-28",
+    "countries_affected": [
+      {
+        "iso2": "AU",
+        "name": "Australia"
+      }
+    ],
+    "passports_affected": "all",
+    "change_type": "entry-requirement",
+    "summary": "Australia made condition 8503 (No Further Stay) mandatory on all Visitor visas, Electronic Travel Authorities and eVisitor visas.",
+    "before": "Condition 8503 was mandatory only for some Visitor visa streams, discretionary for others, and could not be applied to ETAs or eVisitors.",
+    "after": "From 28 November 2026, holders of a Visitor visa (subclass 600), ETA (subclass 601) or eVisitor (subclass 651) generally cannot apply for another substantive visa while in Australia, unless the Minister waives the condition.",
+    "official_source_url": "https://www.legislation.gov.au/F2026L01503/asmade",
+    "extra_source_urls": [],
+    "verified_on": "2026-12-24"
+  },
+  {
+    "id": "nz-kuwait-visa-waiver-suspended-2026-11-12",
+    "date_announced": "2026-11-12",
+    "date_effective": "2026-11-12",
+    "countries_affected": [
+      {
+        "iso2": "NZ",
+        "name": "New Zealand"
+      }
+    ],
+    "passports_affected": [
+      "KW"
+    ],
+    "change_type": "suspension",
+    "summary": "New Zealand suspended visa-waiver travel for citizens of Kuwait from 12 November 2026 until 11 February 2027.",
+    "before": "Kuwaiti citizens could travel to New Zealand under the visa waiver.",
+    "after": "From 11:59pm on 12 November 2026 until 11:59pm on 11 February 2027, Kuwaiti passport holders who would have used the visa waiver need a visa before travelling.",
+    "official_source_url": "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-35.pdf",
+    "extra_source_urls": [],
+    "verified_on": "2026-12-24"
+  },
+  {
+    "id": "us-esta-fee-fy2027-2026-10-01",
+    "date_announced": "2026-10-01",
+    "date_effective": "2026-10-16",
+    "countries_affected": [
+      {
+        "iso2": "US",
+        "name": "United States"
+      }
+    ],
+    "passports_affected": "all",
+    "change_type": "fee-change",
+    "summary": "The United States raised the ESTA authorisation fee slightly, from USD 40.27 to USD 40.62, as part of its yearly inflation adjustment.",
+    "before": "ESTA authorisation fee of USD 40.27.",
+    "after": "ESTA authorisation fee of USD 40.62 for applications from 16 October 2026. The EVUS enrolment fee rose to USD 31.75.",
+    "official_source_url": "https://www.federalregister.gov/documents/2026/10/01/2026-20185/certain-dhs-immigration-related-fees-required-by-hr-1-fiscal-year-2027-adjustments-for-inflation",
+    "extra_source_urls": [],
+    "verified_on": "2026-12-24"
+  },
+  {
+    "id": "th-visa-exemption-30-days-2026-09-02",
+    "date_announced": "2026-09-02",
+    "date_effective": "2026-09-15",
+    "countries_affected": [
+      {
+        "iso2": "TH",
+        "name": "Thailand"
+      }
+    ],
+    "passports_affected": "all",
+    "change_type": "stay-length-changed",
+    "summary": "Thailand replaced its 60-day visa exemption with a 30-day visa exemption for tourism covering 60 countries and territories, from 15 September 2026.",
+    "before": "A 60-day visa exemption scheme covered 93 countries and territories.",
+    "after": "From 15 September 2026, 60 countries and territories get up to 30 days visa-free for tourism, and Seychelles and Mauritius get up to 15 days. Visa on arrival is limited to Azerbaijan, Belarus and Serbia, and some nationalities keep separate bilateral visa exemption agreements.",
+    "official_source_url": "https://newyork.thaiembassy.org/en/content/summary-the-revision-of-thailand-s-visa-exemption?cate=62d1d0b7bc158b1197443ae3",
+    "extra_source_urls": [
+      "https://bsb.thaiembassy.org/en/publicservice/the-revision-of-thailand-s-visa-exemption-and-voa"
+    ],
+    "verified_on": "2026-12-24"
+  }
+]
