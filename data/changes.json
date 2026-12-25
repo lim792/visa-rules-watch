@@ -1,5 +1,28 @@
 [
   {
+    "id": "uy-china-visa-free-2026-12-22",
+    "date_announced": "2026-12-22",
+    "date_effective": "2027-01-01",
+    "countries_affected": [
+      {
+        "iso2": "UY",
+        "name": "Uruguay"
+      }
+    ],
+    "passports_affected": [
+      "CN"
+    ],
+    "change_type": "visa-free-added",
+    "summary": "Uruguay will exempt Chinese citizens holding an ordinary electronic passport from the consular visa requirement for temporary tourism or business visits from 1 January 2027.",
+    "before": "Chinese citizens holding an ordinary passport needed a Uruguayan consular visa for these visits.",
+    "after": "From 1 January 2027, Chinese citizens holding an ordinary passport with an electronic chip who travel temporarily to Uruguay for tourism or business are exempt from the consular visa. The stay is up to 90 days, renewable for a further 90 days. Entry under this exemption is only through Carrasco International Airport, Laguna del Sauce International Airport, the Port of Montevideo, the Port of Colonia del Sacramento or the Port of Carmelo. It does not apply to stays for conferences, conventions or seminars, residence, study or work.",
+    "official_source_url": "https://www.gub.uy/presidencia/institucional/normativa/resolucion-sn026-partir-del-1-enero-2027-ciudadanos-republica-popular-china",
+    "extra_source_urls": [
+      "https://medios.presidencia.gub.uy/legal/2026/resoluciones/12/mrree_548.pdf"
+    ],
+    "verified_on": "2026-12-25"
+  },
+  {
     "id": "cn-hainan-visa-free-20-countries-2026-12-17",
     "date_announced": "2026-12-17",
     "date_effective": "2026-12-18",
